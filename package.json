@@ -1,0 +1,29 @@
+{
+  "name": "quizalem-assignment-3",
+  "version": "1.0.0",
+  "description": "QuizAlem reactive assessment search, navigation and access control",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node scripts/browser.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "private": true,
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.17.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.3.3",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "vite": "^8.4.1"
+  }
+}

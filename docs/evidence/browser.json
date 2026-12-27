@@ -1,0 +1,42 @@
+{
+  "browser": "159.0.8154.113",
+  "checks": [
+    "GET /api/results returned 401",
+    "Student deep link survives sign-in and shows only five own attempts",
+    "GET /api/review returned 403",
+    "GET /api/results/QA-5000 returned 404",
+    "POST /api/catalog returned 403",
+    "Student blocked on both staff routes",
+    "Manager sees 5,000 attempts with 17 rows mounted",
+    "POST /api/catalog returned 403",
+    "POST /api/workspace returned 403",
+    "GET /api/review returned 200",
+    "Review links filter results by subject and status",
+    "Seven keystrokes at 35 ms spacing produced one list request",
+    "Dataset notes issued zero additional list requests",
+    "Reload detail and return preserved /app/results?q=QA-5000&subject=Web+Development&sort=score",
+    "Replacing a running search aborted the obsolete request",
+    "Empty state and HTTP 503 recovery succeeded",
+    "Manager blocked on the publishing route",
+    "GET /api/review returned 200",
+    "GET /api/results returned 401",
+    "Administrator publication reached Student library and logout revoked access",
+    "390 px viewport fits without page overflow, no uncaught page errors"
+  ],
+  "events": [
+    "?q=&subject=Databases&sort=id",
+    "?q=&subject=all&sort=id",
+    "?q=&subject=all&sort=id",
+    "?q=Needs+practice&subject=Databases&sort=id",
+    "?q=&subject=all&sort=id",
+    "?q=QA-5000&subject=all&sort=id",
+    "?q=QA-5000&subject=Web+Development&sort=score",
+    "?q=QA-5000&subject=Web+Development&sort=score",
+    "?q=QA-4999&subject=Web+Development&sort=score",
+    "?q=QA-5000&subject=Web+Development&sort=score",
+    "?q=impossible&subject=Web+Development&sort=score",
+    "?q=&subject=all&sort=id&demo=error",
+    "?q=&subject=all&sort=id",
+    "?q=&subject=all&sort=id"
+  ]
+}
